@@ -144,3 +144,8 @@ GitHub: [arya-m-mern](https://github.com/arya-m-mern)
 ---
 
 Developed as an individual MERN Stack project.
+## UI Design Showcase
+
+The following image presents the visual design concept for ReturnLoop.
+
+![ReturnLoop UI Showcase](screenshots/ReturnLoop%20Smart%20Returns%20Showcase%20(1).png)
