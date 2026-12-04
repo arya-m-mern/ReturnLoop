@@ -1,0 +1,143 @@
+.customer-return-request {
+  background: #ffffff;
+  border: 1px solid #e9e6f5;
+  border-radius: 20px;
+  padding: 28px;
+  margin-bottom: 28px;
+  box-shadow: 0 10px 30px rgba(40, 30, 90, 0.05);
+}
+
+.customer-return-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.customer-return-icon {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: #eee8ff;
+  color: #7650e8;
+}
+
+.customer-return-title h2 {
+  margin: 0 0 7px;
+  color: #17213d;
+  font-size: 21px;
+}
+
+.customer-return-title p {
+  margin: 0;
+  color: #8290aa;
+  font-size: 14px;
+}
+
+.customer-return-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.customer-return-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #34405c;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.customer-return-fields input,
+.customer-return-fields select,
+.customer-return-fields textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #e2e4ed;
+  border-radius: 11px;
+  background: #ffffff;
+  color: #17213d;
+  font: inherit;
+  font-weight: 400;
+  outline: none;
+}
+
+.customer-return-fields input:focus,
+.customer-return-fields select:focus,
+.customer-return-fields textarea:focus {
+  border-color: #7953e8;
+  box-shadow: 0 0 0 3px rgba(121, 83, 232, 0.09);
+}
+
+.customer-return-description {
+  grid-column: 1 / -1;
+}
+
+.customer-return-fields textarea {
+  resize: vertical;
+}
+
+.customer-return-form > button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 23px;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 11px;
+  background: linear-gradient(135deg, #7650e8, #9875f2);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.customer-return-form > button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.customer-return-error,
+.customer-return-success {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 18px;
+  padding: 15px;
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.customer-return-error {
+  background: #fff0f0;
+  color: #d33b45;
+}
+
+.customer-return-success {
+  background: #e7f9f1;
+  color: #12875f;
+}
+
+@media (max-width: 650px) {
+  .customer-return-request {
+    padding: 20px;
+  }
+
+  .customer-return-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .customer-return-description {
+    grid-column: auto;
+  }
+
+  .customer-return-form > button {
+    width: 100%;
+  }
+}
